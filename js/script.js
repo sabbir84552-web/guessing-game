@@ -58,9 +58,11 @@ thirsbid.addEventListener("click",()=>{
         thirsperaid.setAttribute("hidden",true)
         if (thirsinputid.value===targetNumber) {
             alert(`won the player of ${secondpName}`)
+            thirsinputid.value=""
         }
         else{
             alert(`win the player of ${secondpName}`)
+            thirsinputid.value=""
         }
     }
 })
